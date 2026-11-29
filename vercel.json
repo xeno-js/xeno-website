@@ -149,6 +149,461 @@
             "source": "/cli/project-structure",
             "destination": "https://www.xeno-js.it/docs/getting_started/project-structure",
             "permanent": true
+        },
+        {
+            "source": "/docs/core/introduction",
+            "destination": "https://www.xeno-js.it/docs/introduction/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/security/authentication",
+            "destination": "https://www.xeno-js.it/docs/security/authentication/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/core/security/authentication",
+            "destination": "https://www.xeno-js.it/docs/security/authentication/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/core/loggers/pino-logger",
+            "destination": "https://www.xeno-js.it/docs/application/logging/pino-logger/",
+            "permanent": true
+        },
+        {
+            "source": "/fundamentals/overview",
+            "destination": "https://www.xeno-js.it/docs/fundamentals/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/fundamentals/overview",
+            "destination": "https://www.xeno-js.it/docs/fundamentals/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/loggers/pino-logger",
+            "destination": "https://www.xeno-js.it/docs/application/logging/pino-logger/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/middlewares/cors-middleware",
+            "destination": "https://www.xeno-js.it/docs/security/middlewares/cors-middleware/",
+            "permanent": true
+        },
+        {
+            "source": "/fundamentals/xeno-registry",
+            "destination": "https://www.xeno-js.it/docs/fundamentals/xeno-registry/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/fundamentals/xeno-registry",
+            "destination": "https://www.xeno-js.it/docs/fundamentals/xeno-registry/",
+            "permanent": true
+        },
+        {
+            "source": "/security/authorization",
+            "destination": "https://www.xeno-js.it/docs/security/authorization/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/middlewares/csrf-middleware",
+            "destination": "https://www.xeno-js.it/docs/security/middlewares/csrf-middleware/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/vue/observability/sentry-logger",
+            "destination": "https://www.xeno-js.it/docs/application/logging/sentry-vue/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/database/unit-of-work",
+            "destination": "https://www.xeno-js.it/docs/data/unit-of-work/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/cqrs/validation-pipeline",
+            "destination": "https://www.xeno-js.it/docs/application/pipelines/validation/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/cache/redis",
+            "destination": "https://www.xeno-js.it/docs/cache/redis/",
+            "permanent": true
+        },
+        {
+            "source": "/shared/utils/http-utils",
+            "destination": "https://www.xeno-js.it/docs/utils/http/",
+            "permanent": true
+        },
+        {
+            "source": "/core/cqrs/overview",
+            "destination": "https://www.xeno-js.it/docs/application/cqrs/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/vue/security/supabase-auth",
+            "destination": "https://www.xeno-js.it/docs/security/authentication/supabase/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/loggers/overview",
+            "destination": "https://www.xeno-js.it/docs/application/logging/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/shared/utils/guards",
+            "destination": "https://www.xeno-js.it/docs/utils/guards/",
+            "permanent": true
+        },
+        {
+            "source": "/core/cqrs/query-caching-pipeline",
+            "destination": "https://www.xeno-js.it/docs/application/pipelines/caching/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/fundamentals/app-builder",
+            "destination": "https://www.xeno-js.it/docs/fundamentals/app-builder/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/security/authorization",
+            "destination": "https://www.xeno-js.it/docs/security/authorization/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/cqrs/query-caching-pipeline",
+            "destination": "https://www.xeno-js.it/docs/application/pipelines/caching/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/middlewares/options-middleware",
+            "destination": "https://www.xeno-js.it/docs/security/middlewares/options-middleware/",
+            "permanent": true
+        },
+        {
+            "source": "/cqrs/idempotency-pipeline",
+            "destination": "https://www.xeno-js.it/docs/application/pipelines/idempotency/",
+            "permanent": true
+        },
+        {
+            "source": "/utils/http-utils",
+            "destination": "https://www.xeno-js.it/docs/utils/http/",
+            "permanent": true
+        },
+        {
+            "source": "/shared/utils/math-utils",
+            "destination": "https://www.xeno-js.it/docs/utils/math/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/shared/utils/date-utils",
+            "destination": "https://www.xeno-js.it/docs/utils/date/",
+            "permanent": true
+        },
+        {
+            "source": "/core/fundamentals/service-container",
+            "destination": "https://www.xeno-js.it/docs/dependency-injection/service-container/",
+            "permanent": true
+        },
+        {
+            "source": "/cqrs/exception-pipeline",
+            "destination": "https://www.xeno-js.it/docs/application/pipelines/exception/",
+            "permanent": true
+        },
+        {
+            "source": "/core/security/authorization",
+            "destination": "https://www.xeno-js.it/docs/security/authorization/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/core/database/base-datasource",
+            "destination": "https://www.xeno-js.it/docs/data/datasources/datasource/",
+            "permanent": true
+        },
+        {
+            "source": "/core/introduction",
+            "destination": "https://www.xeno-js.it/docs/introduction/",
+            "permanent": true
+        },
+        {
+            "source": "/core/loggers/sentry-logger",
+            "destination": "https://www.xeno-js.it/docs/application/logging/sentry-node/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/cqrs/logging-pipeline",
+            "destination": "https://www.xeno-js.it/docs/application/pipelines/logging/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/shared/utils/string-utils",
+            "destination": "https://www.xeno-js.it/docs/utils/string/",
+            "permanent": true
+        },
+        {
+            "source": "/security/custom-authentication",
+            "destination": "https://www.xeno-js.it/docs/security/authentication/custom/",
+            "permanent": true
+        },
+        {
+            "source": "/core/cqrs/performance-pipeline",
+            "destination": "https://www.xeno-js.it/docs/application/pipelines/performance/",
+            "permanent": true
+        },
+        {
+            "source": "/utils/enumerable",
+            "destination": "https://www.xeno-js.it/docs/utils/enumerable/",
+            "permanent": true
+        },
+        {
+            "source": "/core/fundamentals/app-builder",
+            "destination": "https://www.xeno-js.it/docs/fundamentals/app-builder/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/shared/utils/http-utils",
+            "destination": "https://www.xeno-js.it/docs/utils/http/",
+            "permanent": true
+        },
+        {
+            "source": "/shared/utils/date-utils",
+            "destination": "https://www.xeno-js.it/docs/utils/date/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/cache/overview",
+            "destination": "https://www.xeno-js.it/docs/cache/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/fundamentals/middleware",
+            "destination": "https://www.xeno-js.it/docs/security/middlewares/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/loggers/gdpr-ip-masking",
+            "destination": "https://www.xeno-js.it/docs/application/logging/gdpr-ip-masking/",
+            "permanent": true
+        },
+        {
+            "source": "/loggers/gdpr-ip-masking",
+            "destination": "https://www.xeno-js.it/docs/application/logging/gdpr-ip-masking/",
+            "permanent": true
+        },
+        {
+            "source": "/core/security/csrf-token-service",
+            "destination": "https://www.xeno-js.it/docs/security/middlewares/csrf-token-service/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/security/csrf-token-service",
+            "destination": "https://www.xeno-js.it/docs/security/middlewares/csrf-token-service/",
+            "permanent": true
+        },
+        {
+            "source": "/shared/overview",
+            "destination": "https://www.xeno-js.it/docs/utils/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/shared/overview",
+            "destination": "https://www.xeno-js.it/docs/utils/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/database/database-persistent",
+            "destination": "https://www.xeno-js.it/docs/data/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/vue/fundamentals/vite-env-config",
+            "destination": "https://www.xeno-js.it/docs/vue/vite-env-config/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/vue/fundamentals/vite-env-config",
+            "destination": "https://www.xeno-js.it/docs/vue/vite-env-config/",
+            "permanent": true
+        },
+        {
+            "source": "/vue/cqrs/client-pipelines",
+            "destination": "https://www.xeno-js.it/docs/vue/plugin-vue/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/vue/cqrs/client-pipelines",
+            "destination": "https://www.xeno-js.it/docs/vue/plugin-vue/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/vue/fundamentals/browser-context",
+            "destination": "https://www.xeno-js.it/docs/vue/plugin-vue/",
+            "permanent": true
+        },
+        {
+            "source": "/vue/fundamentals/browser-context",
+            "destination": "https://www.xeno-js.it/docs/vue/plugin-vue/",
+            "permanent": true
+        },
+        {
+            "source": "/vue/cqrs/cqrs-composables",
+            "destination": "https://www.xeno-js.it/docs/vue/plugin-vue/",
+            "permanent": true
+        },
+        {
+            "source": "/vue/cqrs/client-mediator",
+            "destination": "https://www.xeno-js.it/docs/vue/plugin-vue/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/vue/data/remote-data-sources",
+            "destination": "https://www.xeno-js.it/docs/http/client/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/vue/data/http-core",
+            "destination": "https://www.xeno-js.it/docs/http/client/",
+            "permanent": true
+        },
+        {
+            "source": "/core/http-core",
+            "destination": "https://www.xeno-js.it/docs/http/client/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/http-core",
+            "destination": "https://www.xeno-js.it/docs/http/client/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/vue/fundamentals/ioc-registry",
+            "destination": "https://www.xeno-js.it/docs/dependency-injection/service-container/",
+            "permanent": true
+        },
+        {
+            "source": "/vue/fundamentals/ioc-registry",
+            "destination": "https://www.xeno-js.it/docs/dependency-injection/service-container/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/fundamentals/node-request-context",
+            "destination": "https://www.xeno-js.it/docs/fundamentals/context-scopes/",
+            "permanent": true
+        },
+        {
+            "source": "/fundamentals/node-request-context",
+            "destination": "https://www.xeno-js.it/docs/fundamentals/context-scopes/",
+            "permanent": true
+        },
+        {
+            "source": "/core/fundamentals/node-request-context",
+            "destination": "https://www.xeno-js.it/docs/fundamentals/context-scopes/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/fundamentals/result-app-error",
+            "destination": "https://www.xeno-js.it/docs/application/result/",
+            "permanent": true
+        },
+        {
+            "source": "/fundamentals/result-app-error",
+            "destination": "https://www.xeno-js.it/docs/application/result/",
+            "permanent": true
+        },
+        {
+            "source": "/core/fundamentals/result-app-error",
+            "destination": "https://www.xeno-js.it/docs/application/result/",
+            "permanent": true
+        },
+        {
+            "source": "/fundamentals/base-handler",
+            "destination": "https://www.xeno-js.it/docs/application/cqrs/handler/",
+            "permanent": true
+        },
+        {
+            "source": "/core/fundamentals/base-handler",
+            "destination": "https://www.xeno-js.it/docs/application/cqrs/handler/",
+            "permanent": true
+        },
+        {
+            "source": "/fundamentals/entities-mappers",
+            "destination": "https://www.xeno-js.it/docs/data/repositories/repository/#3-implement-the-mapper",
+            "permanent": true
+        },
+        {
+            "source": "/fundamentals/base-controller",
+            "destination": "https://www.xeno-js.it/docs/http/controller/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/fundamentals/base-controller",
+            "destination": "https://www.xeno-js.it/docs/http/controller/",
+            "permanent": true
+        },
+        {
+            "source": "/fundamentals/base-repositories",
+            "destination": "https://www.xeno-js.it/docs/data/repositories/repository/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/fundamentals/base-repositories",
+            "destination": "https://www.xeno-js.it/docs/data/repositories/repository/",
+            "permanent": true
+        },
+        {
+            "source": "/core/fundamentals/base-repositories",
+            "destination": "https://www.xeno-js.it/docs/data/repositories/repository/",
+            "permanent": true
+        },
+        {
+            "source": "/fundamentals/command-query",
+            "destination": "https://www.xeno-js.it/docs/application/cqrs/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/fundamentals/command-query",
+            "destination": "https://www.xeno-js.it/docs/application/cqrs/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/cqrs/concurrency-retry-pipeline",
+            "destination": "https://www.xeno-js.it/docs/application/pipelines/concurrency/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/cqrs/concurrency-retry-pipeline",
+            "destination": "https://www.xeno-js.it/docs/application/pipelines/concurrency/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/middlewares/request-middleware",
+            "destination": "https://www.xeno-js.it/docs/security/middlewares/request-context-midleware/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/security/ssr-adapters",
+            "destination": "https://www.xeno-js.it/docs/security/middlewares/cookie-middleware/",
+            "permanent": true
+        },
+        {
+            "source": "/core/security/role-permission-policy",
+            "destination": "https://www.xeno-js.it/docs/security/authorization/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/security/role-permission-policy",
+            "destination": "https://www.xeno-js.it/docs/security/authorization/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/core/security/custom-authorization",
+            "destination": "https://www.xeno-js.it/docs/security/authorization/overview/",
+            "permanent": true
+        },
+        {
+            "source": "/docs/core/cache/in-memory",
+            "destination": "https://www.xeno-js.it/docs/cache/overview/",
+            "permanent": true
         }
     ]
 }

@@ -1,7 +1,7 @@
 ---
 title: "What is Xeno.JS?"
-description: "Xeno.JS is an application architecture framework for TypeScript. Learn what it is, where it fits in a TypeScript application, and how it helps keep application architecture explicit."
-canonical: "https://www.xeno-js.it/docs/introduction/what-is-xeno-js"
+description: "Discover Xeno.JS, an open-source TypeScript framework for application architecture, with dependency injection, CQRS, pipelines, and domain boundaries."
+canonical: "https://www.xeno-js.it/docs/introduction/"
 publishedAt: "2026-09-29"
 updatedAt: "2026-09-29"
 author:
@@ -21,7 +21,7 @@ breadcrumbs:
   - name: "Introduction"
     url: "https://www.xeno-js.it/docs/introduction"
   - name: "What is Xeno.JS?"
-    url: "https://www.xeno-js.it/docs/introduction/what-is-xeno-js"
+    url: "https://www.xeno-js.it/docs/introduction/"
 related:
   next:
     - "/docs/introduction/why-xeno-js"
@@ -40,7 +40,7 @@ faqs:
   - question: "What problem does Xeno.JS solve?"
     answer: "Xeno.JS addresses the architectural complexity that appears as TypeScript applications grow by making application boundaries, dependencies, use cases, and cross-cutting execution explicit."
   - question: "Can Xeno.JS be used with Fastify, Express, or Hono?"
-    answer: "Yes. Xeno.JS is designed to sit at the application layer, allowing an application to keep its preferred transport framework."
+    answer: "Xeno.JS separates application logic from transport. It provides a Fastify integration; other transports require their own integration."
   - question: "Who is Xeno.JS for?"
     answer: "Xeno.JS is intended for TypeScript applications with meaningful business logic, growing architectural complexity, or a need for explicit application boundaries and dependencies."
 answerSummary: "Xeno.JS is an application architecture framework for TypeScript. It provides explicit boundaries and application-level primitives for dependency injection, commands and queries, pipelines, request context, and application composition without requiring a specific HTTP framework."
@@ -58,15 +58,14 @@ keyFacts:
 
 ## Introduction
 
-Xeno.JS is an **application architecture framework for TypeScript**.
+Xeno.JS is an **open-source TypeScript framework for application architecture**.
+It brings together explicit dependency injection, CQRS commands and queries,
+and execution pipelines to help separate business logic from HTTP and
+infrastructure. Its Node.js runtime can be used without an HTTP server, and
+its ecosystem includes a Vue integration.
 
-It helps you structure applications around explicit boundaries between application logic, domain logic, dependencies, and infrastructure.
-
-Xeno.JS is not an HTTP framework and does not replace the framework you use to expose your application.
-
-> **Your HTTP framework handles HTTP. Xeno.JS handles the application.**
-
-You can use Xeno.JS with the transport, UI framework, or runtime that fits your application.
+Xeno.JS focuses on the application layer; it does not require you to make an
+HTTP framework the center of your application.
 
 ---
 
@@ -107,23 +106,9 @@ Xeno.JS sits at the application layer rather than at the transport layer.
 A simplified view is:
 
 ```text
-┌─────────────────────────────┐
-│ HTTP / CLI / Worker / UI    │
-├─────────────────────────────┤
-│ Presentation                │
-├─────────────────────────────┤
-│ Xeno.JS Application Layer   │
-│                             │
-│ Commands / Queries          │
-│ Application Services        │
-│ Pipelines                   │
-│ Dependency Injection        │
-│ Request Context             │
-├─────────────────────────────┤
-│ Domain                      │
-├─────────────────────────────┤
-│ Infrastructure              │
-└─────────────────────────────┘
+Presentation → Application → Domain ← Infrastructure
+                    ↑
+             Composition root
 ```
 
 The transport is responsible for receiving and returning data.
@@ -134,7 +119,8 @@ The domain contains business rules.
 
 Infrastructure provides the concrete implementations required by the application.
 
-Xeno.JS provides the architectural primitives that connect these layers while keeping their boundaries explicit.
+Xeno.JS provides application primitives and composition tools; the domain can
+remain independent of both the framework and infrastructure.
 
 ---
 
@@ -144,17 +130,12 @@ Xeno.JS brings together several application-level building blocks that are commo
 
 These include:
 
-* explicit dependency injection
-* application scopes and dependency lifetimes
-* commands and queries
-* execution pipelines
-* request context
-* application and domain contracts
-* modular application composition
-
-The goal is not simply to provide more utilities.
-
-The goal is to give these pieces a **coherent application architecture**.
+* [Dependency injection and service lifetimes](/docs/dependency-injection/service-container) make registrations and dependencies explicit.
+* [CQRS commands, queries, and handlers](/docs/application/cqrs/overview) represent application use cases.
+* [Execution pipelines](/docs/application/pipelines/validation) apply configured cross-cutting behavior, such as validation.
+* [Application scopes and request context](/docs/fundamentals/context-scopes) support scoped work in the Node.js runtime.
+* [Domain and persistence contracts](/docs/data/overview) help separate business rules from infrastructure.
+* [Application composition](/docs/fundamentals/app-builder) brings registrations and integrations together.
 
 ---
 
@@ -162,21 +143,12 @@ The goal is to give these pieces a **coherent application architecture**.
 
 Xeno.JS does not require your application to adopt a specific HTTP framework.
 
-You can keep the transport layer that already fits your system and use Xeno.JS underneath it.
-
-For example:
-
-```text
-Fastify ──┐
-Express ──┤
-Hono ─────┼──> Xeno.JS application
-CLI ──────┤
-Worker ───┘
-```
-
-This separation allows the application architecture to remain independent from the way a request enters the system.
-
-The same principle can also be applied on the frontend through the Xeno.JS ecosystem.
+Xeno.JS provides integrations for [Node.js HTTP](/docs/http/plugins/node)
+and [Fastify](/docs/http/plugins/fastify), and can run application work
+without an HTTP server. Other transports can call application use cases through
+their own integration; they are not automatically supported by a built-in adapter.
+The [Vue integration](/docs/vue/plugin-vue) applies application composition on
+the frontend.
 
 ---
 
@@ -194,17 +166,9 @@ Service
 Database
 ```
 
-Xeno.JS starts from the application instead:
-
-```text
-Transport
-   ↓
-Application Use Case
-   ↓
-Domain
-   ↓
-Infrastructure
-```
+Xeno.JS starts from the application use case. It can depend on domain
+contracts, while infrastructure implements those contracts and is wired at the
+composition root.
 
 The distinction is important.
 
@@ -235,7 +199,7 @@ It can be useful when you want:
 * reusable application logic across different transports
 * an architecture that can evolve without coupling everything to a single framework
 
-For a small application with very little business logic, introducing an application architecture framework may not be necessary.
+For a small application with very little business logic, introducing an application architecture framework may not be necessary. Explicit registrations, commands, and handlers also add code and concepts that a team must maintain.
 
 Xeno.JS is designed for applications where **architecture itself becomes an important part of the problem**.
 
@@ -253,10 +217,10 @@ The next pages explain the reasoning behind this approach and how the architectu
 
 ## Next steps
 
-* [Why Xeno.JS?](./introduction/why-xeno-js)
-* [Architecture Overview](./introduction/architecture-overview)
-* [Core Principles](./introduction/core-principles)
-* [Getting Started](./getting-started/installation)
+* [Why use Xeno.JS?](/docs/introduction/why-xeno-js)
+* [Architecture overview](/docs/introduction/architecture-overview)
+* [Core principles](/docs/introduction/core-principles)
+* [Install Xeno.JS](/docs/getting_started/installation)
 
 ---
 
@@ -264,4 +228,4 @@ The next pages explain the reasoning behind this approach and how the architectu
 
 Xeno.JS is an MIT-licensed open source project. It can grow thanks to the support
 of these awesome people. If you'd like to join them, please read more at
-[support section](../support-us)
+[support section](/support-us)

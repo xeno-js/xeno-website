@@ -113,6 +113,7 @@ export default defineConfig({
               items: [
                 { label: 'Overview', link: '/docs/application/logging/overview' },
                 { label: 'Pino Logger', link: '/docs/application/logging/pino-logger' },
+                { label: 'IP Masking and Logging Privacy', link: '/docs/application/logging/gdpr-ip-masking' },
                 { label: 'Sentry Node', link: '/docs/application/logging/sentry-node' },
                 { label: 'Sentry Vue', link: '/docs/application/logging/sentry-vue' },
                 { label: 'Custom Logger', link: '/docs/application/logging/custom-logger' },
@@ -235,6 +236,7 @@ export default defineConfig({
                 { label: 'Allow Method Middleware', link: '/docs/security/middlewares/allow-method' },
                 { label: 'CORS Middleware', link: '/docs/security/middlewares/cors-middleware' },
                 { label: 'CSRF Middleware', link: '/docs/security/middlewares/csrf-middleware' },
+                { label: 'CSRF Token Service', link: '/docs/security/middlewares/csrf-token-service' },
                 { label: 'Cookie Middleware', link: '/docs/security/middlewares/cookie-middleware' },
                 { label: 'Auth Middleware', link: '/docs/security/middlewares/authentication-middleware' },
               ]
@@ -246,6 +248,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             { label: 'Overview', link: '/docs/vue/plugin-vue' },
+            { label: 'Vite Environment Configuration', link: '/docs/vue/vite-env-config' },
           ]
         },
         {
