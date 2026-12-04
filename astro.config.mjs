@@ -15,7 +15,7 @@ export default defineConfig({
       },
       description: 'Xeno.JS is an application architecture framework for TypeScript with explicit dependency injection, DDD, CQRS and modular application boundaries.',
       customCss: ['./src/styles/global.css', './src/styles/docs.css'],
-      social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/xeno-js/xeno-js' }],
+      social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/xeno-js' }],
       logo: {
         src: './static/img/logo.png',
         alt: 'Xeno.JS Logo',
